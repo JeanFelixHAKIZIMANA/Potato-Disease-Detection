@@ -1,0 +1,4 @@
+# For export.py / evaluate_tflite.py. Linux, macOS, WSL2 or Google Colab (not native Windows).
+litert-torch>=0.10
+ai-edge-quantizer>=0.10
+ai-edge-litert>=2.0
