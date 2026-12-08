@@ -1,0 +1,10 @@
+# Install PyTorch first (see README), then: pip install -r requirements.txt
+timm>=1.0
+scikit-learn>=1.4
+pillow>=10
+imagehash>=4.3
+matplotlib>=3.8
+tqdm>=4.66
+onnx>=1.16
+onnxscript>=0.1
+onnxruntime>=1.18
